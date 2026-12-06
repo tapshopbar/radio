@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-12-06",
   "slots": [
     {
       "id": "day",
@@ -1012,6 +1012,38 @@
       "bpm": 100,
       "season": "xmas",
       "lufs": -15.8
+    },
+    {
+      "id": "2026-12-06-snowy-rooftops",
+      "title": "눈 쌓인 지붕 · snowy rooftops",
+      "file": "music/snowy-rooftops.m4a",
+      "playlists": [
+        "wine",
+        "alone",
+        "focus"
+      ],
+      "gain": 1,
+      "suno": "눈 쌓인 지붕 · snowy rooftops (v6, hollow-body jazz guitar + Rhodes duo, 104 BPM, 3:30, v1 49cd08cb)",
+      "added": "2026-12-06",
+      "bpm": 104,
+      "season": "xmas",
+      "lufs": -15.7
+    },
+    {
+      "id": "2026-12-06-wrapping-paper",
+      "title": "포장지 소리 · wrapping paper",
+      "file": "music/wrapping-paper.m4a",
+      "playlists": [
+        "wine",
+        "friends",
+        "weekend"
+      ],
+      "gain": 1,
+      "suno": "포장지 소리 · wrapping paper (v6, felt piano + nylon guitar duo, 100 BPM, 3:30, v1 df2d4952)",
+      "added": "2026-12-06",
+      "bpm": 100,
+      "season": "xmas",
+      "lufs": -15.3
     }
   ],
   "season": {
